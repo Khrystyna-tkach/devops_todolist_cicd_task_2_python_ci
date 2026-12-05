@@ -10,6 +10,9 @@ env:
 jobs:
   python-ci:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: src
     steps:
       - name: Check repo
         uses: actions/checkout@v6
