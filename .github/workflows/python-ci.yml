@@ -28,7 +28,7 @@ jobs:
       - name: Run tests
         run: python manage.py test
       - name: Coverage
-        run: coverage run --source=. manage.py pytest
+        run: coverage run --source=. manage.py test
       - name: Display coverage
         run: coverage report -m
       - name: Check code style
