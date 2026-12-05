@@ -26,9 +26,9 @@ jobs:
           pip install -r requirements.txt
           pip install pytest coverage flake8
       - name: Run tests
-        run: pytest
+        run: python manage.py test
       - name: Coverage
-        run: coverage run --source=. -m pytest
+        run: coverage run --source=. manage.py pytest
       - name: Display coverage
         run: coverage report -m
       - name: Check code style
